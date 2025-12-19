@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+.trending {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.trending-text h2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 38px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.trending-text p {
+    font-family:"Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.colection-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.first-card {
+    gap: 15px;
+    border-radius: 20px;
+}
+.first-card img {
+    width: 430px;
+    height: 430px;
+    border-radius: 20px;
+}
+.child-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    /* gap: 15px; */
+}
+.child-cards img {
+    width: 130px;
+    height: 120px;
+    border-radius: 20px;
+}
+.number-more {
+    gap: 10px;  
+    width: 130px;    
+    /* height: 150px; */
+    padding-top: 40px;
+    padding-right: 15px;
+    padding-bottom: 32px;
+    padding-left: 25px;     
+    border-radius: 20px;
+    background-color: #A259FF;
+}
+.number-more p {
+    font-family: "Space Mono",sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.animals-comm {
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.animals-comm> p {
+    font-family:"Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.ava img {
+    width: 24px;
+    height: 24px;
+    border-radius: 100px;
+}

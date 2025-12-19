@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.containerGrib {
+    max-width: 1580px;
+    padding: 0;
+    margin: 0;
+    margin: auto;
+}
+
+.magic-mashrooms {
+    display: flex;
+    align-items: center;
+}
+
+.magic-mashrooms img {
+    width: 100%;
+    height: 790px;
+}
+
+.grib-text {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: absolute;
+    width: 1580px;
+    height: 790px;
+    background: linear-gradient(180deg, rgba(162, 89, 255, 0) 0%, #A259FF 100%);
+}
+
+.grib-texting {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 40px;
+    width: 90%;
+    height: 220px;
+}
+
+.artists {
+    width: 745px;
+    height: 220px;
+}
+
+.see-grib img {
+    width: 20px;
+    height: 20px;
+}
+
+.artist img {
+    width: 24px;
+    height: 24px;
+}
+
+.artist {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 151px;
+    gap: 12px;
+    height: 44px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 20px;
+    background-color: #3B3B3B;
+    color: #FFFFFF;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+}
+
+.grib-texting h2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 51px;
+    margin-top: 15px;
+    line-height: 110%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+
+.see-grib {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 198px;
+    height: 60px;
+    gap: 12px;
+    padding-top: 22px;
+    padding-right: 50px;
+    padding-bottom: 22px;
+    padding-left: 50px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 30px;
+}
+
+.timer {
+    width: 345px;
+    height: 160px;
+    gap: 10px;
+    border-radius: 20px;
+    padding: 30px;
+    background-color: #3B3B3B80;
+    p {
+        font-family: "Space Mono";
+        font-weight: 400;
+        font-style: "Regular";
+        font-size: 12px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+    }
+}
+
+.time {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    h2 {
+        font-family: "Space Mono";
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 38px;
+        line-height: 120%;
+        letter-spacing: 0%;
+        text-transform: capitalize;
+        color: #FFFFFF;
+    }
+    p {
+        font-family: "Space Mono";
+        font-weight: 400;
+        font-style: "Regular";
+        font-size: 12px;
+        line-height: 110.00000000000001%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+    }
+
+}

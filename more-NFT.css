@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* .container {
+    max-width: 1179px;
+    width: 100%;
+    margin: auto;
+} */
+
+.more-nft {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+    height: 91px;
+}
+.more-text h2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 38px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color:  #FFFFFF; 
+    text-align: center;
+    margin-bottom: 10px;
+}
+.more-text p {
+    font-family:"Work Sans", sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 22px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.see-all {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 197px;
+    height: 75px;
+    gap: 12px;
+    padding-right: 40px;
+    padding-left: 35px;
+    border-radius: 20px;
+    border-width: 2px;
+    border: 1px solid #A259FF;
+    background-color: #2B2B2B;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+}
+.see-all img {
+    width: 22px;
+    height: 22px;
+}
+.nft-cards {
+    display: flex;
+    padding-top: 20px;
+    flex-wrap: wrap;
+    height: 590px;
+    gap: 25px;
+    margin-top: 55px;
+}
+.nft-card {
+    width: 430px;
+    height: 469px;
+}
+.nft-card img {
+    width: 430px;
+    height: 360px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.nft-descript {
+    width: 430px;
+    height: 173px;
+    gap: 25px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-bottom: 25px;
+    margin-top: -5px;
+    padding-left: 30px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: #3B3B3B;
+}
+.nft-descript h2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: "SemiBold";
+    font-size: 22px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.moon {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+.nft-descript img {
+    width: 24px;
+    height: 24px;
+    border-radius: 120px;
+}
+.nft-descript p {
+    font-family:"Space Mono", sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.price-nft {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.price .p1 {
+    font-family: "Space Mono",sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 12px;
+    line-height: 110%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+    color: #858584;
+}
+.price2 .p1 {
+    font-family: "Space Mono",sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 12px;
+    line-height: 110%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+    color: #858584;
+}
+.price .p2 {
+    font-family: "Space Mono", sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.price2 {
+    text-align: end;
+}
+.price2 .p2 {
+    font-family: "Space Mono", sans-serif;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: right;
+    color: #FFFFFF;
+}

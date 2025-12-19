@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.containerEnd {
+    max-width: 1580px;
+    padding: 0;
+    margin: 0;
+    margin: auto;
+    background-color: #3B3B3B;
+    height: 334px;
+    gap: 30px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 95px;
+    display: flex;
+}
+
+.end-info {
+    width: 1187px;
+    height: 221px;
+    margin-left: 50px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.market1 {
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    margin-bottom: 30px;
+}
+.market img {
+    width: 32px;
+    height: 32px;
+}
+.market h2 {
+    color: #FFFFFF;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.market p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    margin-top: 25px;
+    letter-spacing: 0%;
+    color: #CCCCCC;
+}
+.community {
+    margin-top: 10px;
+}
+
+.explore h2 {
+    color: #FFFFFF;
+    font-family: "Space Mono", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin-bottom: 25px;
+}
+.explore p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+    color: #CCCCCC;
+}
+.join-our {
+    width: 420px;
+    height: 184px;
+}
+.join-our h2 {
+    font-family: "Space Mono", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+.join-our p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    margin-top: 25px;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #CCCCCC;
+}
+.containerLine {
+    max-width: 1359px;
+    margin: auto;
+    margin-top: -50px;
+    p {
+        font-family:"Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 110%;
+        letter-spacing: 0%;
+        color: #CCCCCC;
+    }
+}
+.line {
+    height: 1px;
+    border-width: 1px;
+    background-color: #858584;
+    margin-bottom: 20px;
+}
